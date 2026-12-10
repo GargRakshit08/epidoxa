@@ -10,7 +10,7 @@ import numpy as np
 
 from .calibrator import CalibratedPrediction, CalibrationResult, build_feature_row, score_from_ml_probs
 from .cascade import Cascade
-from .config import DISCLAIMER_TEXT, SECTOR_RATE_BETAS
+from .config import SECTOR_RATE_BETAS
 from .custody import Claim
 from .ingest import DocumentIndex, MarketDataset
 from .quarantine import envelope, leaked
