@@ -406,7 +406,7 @@ def load_market_from_dir(data_dir: str, schema_path: str | None = None) -> Marke
             if isinstance(parsed, dict) and "prices" in parsed and "documents" in parsed:
                 bundle_data = parsed
                 break
-        except Exception:
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError):
             continue
 
     if bundle_data is not None:

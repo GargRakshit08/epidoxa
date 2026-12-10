@@ -155,7 +155,7 @@ def _try_gemini_enrichment(
         hi = str(parsed.get("hinglish", "")).strip()
         if j and pe and hi and not any(leaked(x, canary) for x in (j, pe, hi)):
             return (j, pe, hi)
-    except Exception:
+    except (ImportError, ValueError, KeyError, TypeError, OSError, json.JSONDecodeError):
         return None
     return None
 

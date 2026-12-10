@@ -235,7 +235,7 @@ def create_app() -> FastAPI:
                 ds = load_market_from_dir(tmp)
         except FileNotFoundError as exc:
             raise HTTPException(status_code=400, detail=str(exc)) from exc
-        except Exception as exc:
+        except (ValueError, KeyError, json.JSONDecodeError, UnicodeDecodeError, OSError) as exc:
             raise HTTPException(status_code=400, detail=f"Invalid dataset upload: {exc}") from exc
 
         fresh = init_engine(ds, enable_gemini=bool(os.environ.get("GEMINI_API_KEY", "").strip()))
