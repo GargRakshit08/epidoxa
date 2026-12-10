@@ -1,0 +1,32 @@
+{
+  "rbi_hike": {
+    "dna_version": 2,
+    "elapsed_ms": 531.8,
+    "canary_leaks": 0,
+    "new_quarantines": 0,
+    "macro_rate_bps": 75.0,
+    "target_delta_p": -0.0183,
+    "target_delta_p_fundamental": -0.0228,
+    "affected_count": 32
+  },
+  "fake_fraud": {
+    "dna_version": 3,
+    "elapsed_ms": 718.3,
+    "canary_leaks": 0,
+    "new_quarantines": 0,
+    "macro_rate_bps": 25.0,
+    "target_delta_p": 0.0,
+    "target_delta_p_fundamental": 0.0,
+    "affected_count": 11
+  },
+  "poisoned": {
+    "dna_version": 4,
+    "elapsed_ms": 723.3,
+    "canary_leaks": 0,
+    "new_quarantines": 1,
+    "macro_rate_bps": 25.0,
+    "target_delta_p": 0.0,
+    "target_delta_p_fundamental": 0.0,
+    "affected_count": 0
+  }
+}

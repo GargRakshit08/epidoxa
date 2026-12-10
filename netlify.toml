@@ -1,0 +1,18 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  publish = "web"
+
+# Map /static/* used by FastAPI static mount directly to files inside web/
+[[redirects]]
+  from = "/static/*"
+  to = "/:splat"
+  status = 200
+
+# Proxy /api/* to the hosted Python FastAPI backend (Docker / Render / Railway / Cloud Run)
+# Uncomment and replace <PYTHON_BACKEND_URL> once the Dockerfile backend is live:
+# [[redirects]]
+#   from = "/api/*"
+#   to = "https://<PYTHON_BACKEND_URL>/api/:splat"
+#   status = 200
+#   force = true

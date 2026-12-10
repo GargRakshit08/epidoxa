@@ -1,0 +1,48 @@
+{
+  "product": "EPIDOXA",
+  "disclaimer": "Research & Education Only \u2014 Paper Trading Simulation (\u20b910,00,000 virtual capital). EPIDOXA does not provide SEBI-registered investment advice, brokerage execution, or guaranteed returns. Company codes (A01\u2013A50), dates, and prices remain anonymised per PromptWaves Rule 4.1.",
+  "portfolio": {
+    "positions": {
+      "A37": 0.0959,
+      "A47": 0.0959,
+      "A48": 0.0959,
+      "A50": 0.0959,
+      "A06": 0.0883,
+      "A12": 0.0629,
+      "A33": 0.0359,
+      "A04": 0.0261,
+      "A17": 0.0261,
+      "A34": 0.0123,
+      "A46": 0.004
+    },
+    "cash": 0.3608,
+    "invested": 0.6392,
+    "expected_sharpe": 1.735,
+    "historical_mdd": 0.1198,
+    "sector_exposure": {
+      "Banks": 0.1318,
+      "Chemicals": 0.122,
+      "Energy": 0.1082,
+      "FMCG": 0.0959,
+      "Auto": 0.0883,
+      "Metals": 0.0629,
+      "IT": 0.0261,
+      "Cement": 0.004
+    },
+    "receipts": [
+      {
+        "rule": "cash_floor",
+        "why": "enforced minimum cash floor 20%"
+      },
+      {
+        "rule": "mdd_cap",
+        "why": "scaled positions from 14.8% MDD to 12.0% (<= 12%)"
+      }
+    ],
+    "weight_diff": {},
+    "n_positions": 11,
+    "paper_capital_inr": 1000000,
+    "invested_inr": 639200,
+    "cash_inr": 360800
+  }
+}

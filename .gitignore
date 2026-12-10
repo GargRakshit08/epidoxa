@@ -1,0 +1,16 @@
+# Python & local artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+*.db
+
+# Exclude superseded prototype from submission git repo
+notarisk/
+.taste-skill/
+.netlify/
+PromptWaves Participant Handbook.pdf

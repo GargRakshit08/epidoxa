@@ -1,0 +1,24 @@
+{
+  "prices_file": "prices.csv",
+  "documents_file": "documents.json",
+  "companies_file": "companies.json",
+  "columns": {
+    "prices": {
+      "company": "company",
+      "week_idx": "week_idx",
+      "close": "close",
+      "benchmark_close": "benchmark_close",
+      "volume": "volume"
+    },
+    "documents": {
+      "id": "id",
+      "kind": "kind",
+      "source": "source",
+      "domain": "domain",
+      "ts": "ts",
+      "text": "text",
+      "company": "company",
+      "trust": "trust"
+    }
+  }
+}
